@@ -1,0 +1,14 @@
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\bin\Debug\net10.0\AndOperatorWith.exe
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\bin\Debug\net10.0\AndOperatorWith.deps.json
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\bin\Debug\net10.0\AndOperatorWith.runtimeconfig.json
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\bin\Debug\net10.0\AndOperatorWith.dll
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\bin\Debug\net10.0\AndOperatorWith.pdb
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\AndOperatorWith.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\AndOperatorWith.AssemblyInfoInputs.cache
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\AndOperatorWith.AssemblyInfo.cs
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\AndOperatorWith.csproj.CoreCompileInputs.cache
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\AndOperatorWith.dll
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\refint\AndOperatorWith.dll
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\AndOperatorWith.pdb
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\AndOperatorWith.genruntimeconfig.cache
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\AndOperatorWith\obj\Debug\net10.0\ref\AndOperatorWith.dll

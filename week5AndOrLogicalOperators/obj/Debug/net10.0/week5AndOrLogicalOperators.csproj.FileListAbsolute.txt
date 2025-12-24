@@ -1,0 +1,14 @@
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\bin\Debug\net10.0\week5AndOrLogicalOperators.exe
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\bin\Debug\net10.0\week5AndOrLogicalOperators.deps.json
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\bin\Debug\net10.0\week5AndOrLogicalOperators.runtimeconfig.json
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\bin\Debug\net10.0\week5AndOrLogicalOperators.dll
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\bin\Debug\net10.0\week5AndOrLogicalOperators.pdb
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\week5AndOrLogicalOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\week5AndOrLogicalOperators.AssemblyInfoInputs.cache
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\week5AndOrLogicalOperators.AssemblyInfo.cs
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\week5AndOrLogicalOperators.csproj.CoreCompileInputs.cache
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\week5AndOrLogicalOperators.dll
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\refint\week5AndOrLogicalOperators.dll
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\week5AndOrLogicalOperators.pdb
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\week5AndOrLogicalOperators.genruntimeconfig.cache
+C:\Users\kkerl\source\repos\week5AndOrLogicalOperators\week5AndOrLogicalOperators\obj\Debug\net10.0\ref\week5AndOrLogicalOperators.dll
